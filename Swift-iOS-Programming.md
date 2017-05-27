@@ -1,4 +1,4 @@
-**iOS book and apple's guide**
+**Swift book and apple's guide**
 
 * [Swift Programming - Matthew Mathias]( https://drive.google.com/open?id=0B6h-QhE0KMzJcm5GX1dYWldjTm8)
 
