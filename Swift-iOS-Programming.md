@@ -4,6 +4,9 @@
 
 * [Swift Programming Guide - Apple](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/TheBasics.html#//apple_ref/doc/uid/TP40014097-CH5-ID309)
 
+**Class Code**
+[28-May-2017](http://swift.sandbox.bluemix.net/#/repl/5935bd5d73714867bfb52fd8)
+
 
 **VM/Hackintosh**
 
