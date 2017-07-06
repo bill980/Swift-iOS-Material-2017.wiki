@@ -10,6 +10,8 @@
 
 * [11-June-2017](http://swift.sandbox.bluemix.net/#/repl/593e630c063832217318f360)
 
+* [02-Jully-2017](http://swift.sandbox.bluemix.net/#/repl/595df58fba40444d6f956737)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
