@@ -12,6 +12,8 @@
 
 * [02-Jully-2017](http://swift.sandbox.bluemix.net/#/repl/595df58fba40444d6f956737)
 
+* [09-Jully-2017](http://swift.sandbox.bluemix.net/#/repl/596205fc910baa6dd2863958)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
