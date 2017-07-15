@@ -10,9 +10,12 @@
 
 * [11-June-2017](http://swift.sandbox.bluemix.net/#/repl/593e630c063832217318f360)
 
-* [02-Jully-2017](http://swift.sandbox.bluemix.net/#/repl/595df58fba40444d6f956737)
+* [02-July-2017](http://swift.sandbox.bluemix.net/#/repl/595df58fba40444d6f956737)
 
-* [09-Jully-2017](http://swift.sandbox.bluemix.net/#/repl/596205fc910baa6dd2863958)
+* [09-July-2017](http://swift.sandbox.bluemix.net/#/repl/596205fc910baa6dd2863958)
+
+**Lab Tasks**
+* [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
 
 **VM/Hackintosh**
 
