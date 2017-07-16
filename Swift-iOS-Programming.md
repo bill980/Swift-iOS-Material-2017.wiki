@@ -14,6 +14,9 @@
 
 * [09-July-2017](http://swift.sandbox.bluemix.net/#/repl/596205fc910baa6dd2863958)
 
+* [16-July-2017](http://swift.sandbox.bluemix.net/#/repl/596b3f14d784810564c468e2)
+
+
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
 
