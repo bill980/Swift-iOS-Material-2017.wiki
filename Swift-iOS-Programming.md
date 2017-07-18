@@ -20,6 +20,8 @@
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
 
+* [16-July-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJY3FESUVXckxTSU0)
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
