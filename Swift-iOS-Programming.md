@@ -24,6 +24,9 @@
 
 * [16-July-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJY3FESUVXckxTSU0)
 
+* [23-July-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJZ1FPMTB0SkU1Y0E)
+
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
