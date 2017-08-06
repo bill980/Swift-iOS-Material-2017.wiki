@@ -22,6 +22,8 @@
 
 * [30-July-2017](http://swift.sandbox.bluemix.net/#/repl/597db638a4761b60fc19db5a)
 
+* [6-Aug-2017](http://swift.sandbox.bluemix.net/#/repl/5986d4e9aefd9e29e57c5584)
+
 
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
@@ -32,7 +34,6 @@
 
 * [30-July-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJRUIwbm9vTnRPd1k)
 
-* [6-Aug-2017](http://swift.sandbox.bluemix.net/#/repl/5986d4e9aefd9e29e57c5584)
 
 **VM/Hackintosh**
 
