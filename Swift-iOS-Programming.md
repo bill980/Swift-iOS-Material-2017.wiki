@@ -34,6 +34,8 @@
 
 * [30-July-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJRUIwbm9vTnRPd1k)
 
+* [06-Aug-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJd1hPYnhuRUhRMnc)
+
 
 **VM/Hackintosh**
 
