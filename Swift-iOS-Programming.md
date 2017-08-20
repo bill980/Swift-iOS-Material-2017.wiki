@@ -26,6 +26,8 @@
 
 * [13-Aug-2017](http://swift.sandbox.bluemix.net/#/repl/59900f97bfcbe501a230bfd5)
 
+* [20-Aug-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJSHBMS1hiYm00ZHM)
+
 
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
