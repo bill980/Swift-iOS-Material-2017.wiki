@@ -43,7 +43,7 @@
 
 * [13-Aug-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJdmtzTVRvaDlvamM)
 
-20-Aug-2017 Test1
+* 20-Aug-2017 Test1
 
 **VM/Hackintosh**
 
