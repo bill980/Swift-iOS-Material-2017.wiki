@@ -48,6 +48,13 @@
 
 * 20-Aug-2017 Test1
 
+* [27-Aug-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJMGI4eVpjUDB6V00)
+
+* 3-Sep-2017 Eid ul Adha
+
+* [10-Sep-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJVFphRXV5eVFRVTQ)
+
+
 **VM/Hackintosh**
 
  * [VM/Hackintosh Guide](https://drive.google.com/open?id=0B6h-QhE0KMzJSFJCdHE4bjhsRkk)
