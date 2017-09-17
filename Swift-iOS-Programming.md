@@ -32,6 +32,7 @@
 
 * [10-Sep-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJX2NjUTZGWGVBV0U/view?usp=sharing)
 
+* [17-Sep-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJbG43aHR0b1hBVm8)
 
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
