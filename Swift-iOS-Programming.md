@@ -38,6 +38,8 @@
 
 * [08-Oct-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJOWxINlhkM1FEXzQ)
 
+* [15-Oct-2017](https://drive.google.com/open?id=0B6h-QhE0KMzJSDY0NXl2Smo0TEk)
+
 
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
