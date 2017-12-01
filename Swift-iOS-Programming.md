@@ -48,6 +48,8 @@
 
 * [12-Nov-2017](https://drive.google.com/open?id=1mdw3JfQBR20fW0MxMzbjfK8_MBJaFoVd)
 
+* [19-Nov-2017](https://drive.google.com/open?id=1AH2r3Ch1GTLIPCjOTI2Ytb_TIwsn1sXk)
+
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
 
