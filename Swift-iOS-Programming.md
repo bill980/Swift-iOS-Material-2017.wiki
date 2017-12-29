@@ -50,6 +50,16 @@
 
 * [19-Nov-2017](https://drive.google.com/open?id=1AH2r3Ch1GTLIPCjOTI2Ytb_TIwsn1sXk)
 
+* [26-Nov-2017](https://drive.google.com/open?id=1WQDPYM5AiJ_94BmzouaV0zU9M4-yD1JU)
+
+* [03-Dec-2017](https://drive.google.com/open?id=1WQDPYM5AiJ_94BmzouaV0zU9M4-yD1JU)
+
+* [10-Dec-2017](https://drive.google.com/open?id=1WQDPYM5AiJ_94BmzouaV0zU9M4-yD1JU)
+
+* [10-Dec-2017 Off]
+
+
+
 **Lab Tasks**
 * [09-July-2017](https://drive.google.com/file/d/0B6h-QhE0KMzJeEFTQ0h2WnM2RWM/view?usp=sharing)
 
