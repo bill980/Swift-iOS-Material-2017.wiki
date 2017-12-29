@@ -56,7 +56,10 @@
 
 * [10-Dec-2017](https://drive.google.com/open?id=1WQDPYM5AiJ_94BmzouaV0zU9M4-yD1JU)
 
-* [10-Dec-2017 Off]
+* [17-Dec-2017](Off)
+
+* [24-Dec-2017](https://drive.google.com/open?id=1oNhMHhKm8fIfijla70budjUFveGSlCJ1)
+
 
 
 
