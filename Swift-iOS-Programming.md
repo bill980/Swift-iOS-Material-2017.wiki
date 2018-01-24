@@ -62,6 +62,11 @@
 
 * [31-Dec-2017](https://drive.google.com/open?id=12JubjzLU0LPMVgXDKsZsSW7sg_7_wrlI)
 
+* [07-Jan-2018](https://drive.google.com/open?id=1Nbx_b3VV5kD8abiyz4AxJiTXC6bcE8mp)
+
+* [14-Jan-2018](https://drive.google.com/open?id=1Nbx_b3VV5kD8abiyz4AxJiTXC6bcE8mp)
+
+* [21-Jan-2018](https://drive.google.com/open?id=1Nbx_b3VV5kD8abiyz4AxJiTXC6bcE8mp)
 
 
 **Lab Tasks**
